@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FORM</title>
+</head>
+<body>
+    <h1>Student form</h1>
+
+    <form action="" autocomplete="off">
+        <fieldset>
+            <legend>Student information</legend>
+        <label for="sn">Student name:</label>
+        <input type="text" name="stuname" placeholder="Enter your name" id="sn" required><br> <br>
+        <label for="pn">Phone number :</label>
+        <input type="tel" name="phname" placeholder="Enter your phone number" id="pn" maxlength="10"><br> <br>
+        <label for="ps"> Password :</label>
+        <input type="password" placeholder="Enter your password" name="stupass" id="ps" minlength="5"><br><br>
+        <label for="ag"> Student age :</label>
+        <input type="number" placeholder="Enter your age" name="stuage" id="ag"><br><br>
+        <label for="em">Student email :</label>
+        <input type="email" placeholder="Enter your email" name="stuemail" id="em" value="student@gmail.com" readonly><br><br>
+        <label for="">Subjects</label><br> 
+
+        <input type="checkbox" name="sub" id="s1" value="HTML">
+        <label for="s1"> HTML</label>
+        <input type="checkbox" name="sub" id="s2" value="CSS">
+        <label for="s2"> CSS</label>
+        <input type="checkbox" name="sub" id="s3" value="JS">
+        <label for="s3">JS</label> <br><br>
+
+        <label for="">Select your gender</label><br><br>
+        
+        <label for="g1">Male</label>
+        <input type="radio" name="gen" id="g1" value="Male">
+
+        <label for="g2">Female</label>
+        <input type="radio" name="gen" id="g2" value="Female">
+
+        <label for="g3">Others</label>
+        <input type="radio" name="gen" id="g3" value="Others"><br><br>
+
+        <label for="">Date Of Birth  </label>
+        <input type="date" name="dob" id=""><br> <br>
+
+        <label for="ad">Address</label><br>
+        <textarea name="add" id="ad" placeholder="Enter address"></textarea><br>
+
+        <label for="">Select the course</label>
+
+        <select name="course" id="">
+            <option value=""></option>
+            <option value="java">Java full Stack</option>
+            <option value="python">Python full Stack</option>
+            <option value="Mern">Mern Stack</option>
+        </select>
+        <br><br>
+
+        <label for="">Expected salary</label>
+        <input type="range" name="sal" id="" min="10000" max="50000"> <br><br>
+
+
+
+
+
+
+
+
+
+        <button type="submit">submit</button>
+        <button type="reset">reset</button>
+        <input type="submit" value="submit by input">
+        <input type="reset" value="reset by input"> <br><br>
+        <button> Register</button>
+    </fieldset>
+    </form>
+</body>
+</html>
